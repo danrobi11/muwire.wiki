@@ -8,7 +8,7 @@ The first time you run the hostcache it will print out a long string which is it
 
 # Building signed installers
 
-To build all-in-one bundles of MuWire which contain all necessary dependencies (Java, I2P, MuWire) look at the muwire-pkg project.
+To build all-in-one bundles of MuWire which contain all necessary dependencies (Java, I2P, MuWire) look at the [muwire-pkg](https://github.com/danrobi11/muwire-pkg) project.
 
 It is recommended to sign your installers. To do so you will need to purchase signing certificates. For windows, you can purchase an "Open Source Signing Certificate" from [Certum](https://certum.eu/). For Mac, you need to purchase one from Apple. The Linux AppImages can be signed with a GPG key.
 

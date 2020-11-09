@@ -22,7 +22,7 @@ To customize the wizard, you need to create a file with default wizard propertie
 
 The following property defaults can be customized in this manner:
 
-# default location for downloaded files
+```# default location for downloaded files
 downloadLocation=/some/absolute/path
 
 # default location where to store incomplete files
@@ -49,6 +49,8 @@ outBw=256
 # TCP & UDP router port
 i2npTcpPort=<random integer>
 i2npUdpPort=<random integer>
+```
+
 Embedded or external router?
 If the I2P or I2Pd router is already packaged for your distribution, you should go with an external router. To my knowledge Debian and Arch do that.
 

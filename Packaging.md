@@ -22,7 +22,8 @@ To customize the wizard, you need to create a file with default wizard propertie
 
 The following property defaults can be customized in this manner:
 
-```# default location for downloaded files
+```
+# default location for downloaded files
 downloadLocation=/some/absolute/path
 
 # default location where to store incomplete files

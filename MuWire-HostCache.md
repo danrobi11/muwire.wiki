@@ -4,13 +4,13 @@ If you run a HostCache you will help the MuWire network maintain connectivity, a
 
 # Building from source
 
-1.Clone the latest MuWire source code either from github or from gitlab
+1. Clone the latest MuWire source code either from github or from gitlab
 
-2.Build using ```./gradlew clean assemble.``` You need to have JDK 11 installed on the build box.
+2. Build using ```./gradlew clean assemble.``` You need to have JDK 11 installed on the build box.
 
-3.Look inside ```host-cache/build/distributions```. Untar ```host-cache-x.y.z.tar```
+3. Look inside ```host-cache/build/distributions```. Untar ```host-cache-x.y.z.tar```
 
-4.The hostcache requires an I2P router with I2CP interface enabled to run. Edit ```$HOME/.MuWireHostCache/i2p.properties``` and set the appropriate i2cp options there. Example options:
+4. The hostcache requires an I2P router with I2CP interface enabled to run. Edit ```$HOME/.MuWireHostCache/i2p.properties``` and set the appropriate i2cp options there. Example options:
 - ```i2cp.tcp.host``` - host of the i2p router i2cp interface
 - ```i2cp.tcp.port``` - port of the i2p router i2cp interface
 - ```inbound.length``` and ```outbound.length``` - what length tunnels to create

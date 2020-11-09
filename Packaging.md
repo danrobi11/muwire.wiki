@@ -52,16 +52,18 @@ i2npTcpPort=<random integer>
 i2npUdpPort=<random integer>
 ```
 
-Embedded or external router?
+# Embedded or external router?
+
 If the I2P or I2Pd router is already packaged for your distribution, you should go with an external router. To my knowledge Debian and Arch do that.
 
 Otherwise you can opt to use MuWire's embedded router. Packaging that is a more involved process:
 
-Enable the external router by passing the following property to the Java Virtual Machine:
+1 Enable the external router by passing the following property to the Java Virtual Machine:
 -DembeddedRouter=true
 
-Copy the reseed certificates into $HOME/.MuWire/certificates/reseed
-From here copy the following files into $HOME/.MuWire/geoip :
+2 Copy the reseed certificates into $HOME/.MuWire/certificates/reseed
+
+3 From here copy the following files into $HOME/.MuWire/geoip :
 countries.txt
 continents.txt
 GeoLite2-Country.mmdb.gz

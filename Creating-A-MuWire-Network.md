@@ -1,7 +1,7 @@
 This document describes how to set up a MuWire network of your own. All you need is a computer with internet connection. I operate the current MuWire network from my home, using residential broadband.
 
 The Hostcache
-The Hostcache is the entry point to the MuWire network. Detailed instructions on running one are available at the Hostcache page.
+The Hostcache is the entry point to the MuWire network. Detailed instructions on running one are available at the [Hostcache page]().
 
 The first time you run the hostcache it will print out a long string which is it's "B64" address. Copy paste that string and put it in the file core/src/main/groovy/com/muwire/core/hostcache/CacheServers.groovy. See the pattern of existing hostcaches on how to add a new one. That is all!
 

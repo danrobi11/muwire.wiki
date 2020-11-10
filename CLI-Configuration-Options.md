@@ -1,4 +1,5 @@
-Core Options
+# Core Options
+
 These go in $HOME/.MuWire/MuWire.properties
 
 - allowUntrusted (true/false) Whether to allow connections not marked as trusted. Default is true. If you set this to false MuWire will only connect to peers marked as "Trusted"
